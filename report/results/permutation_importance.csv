@@ -1,0 +1,31 @@
+,mean drop in macro-F1,SD
+Curricular units 1st sem (approved),0.1893,0.0041
+Tuition fees up to date,0.0792,0.0038
+Course,0.0393,0.0032
+Curricular units 1st sem (evaluations),0.0317,0.0038
+Curricular units 1st sem (enrolled),0.0292,0.003
+Curricular units 1st sem (grade),0.0276,0.0039
+Age at enrollment,0.0263,0.0037
+Scholarship holder,0.0158,0.0026
+Mother's occupation,0.0132,0.0027
+GDP,0.0112,0.0014
+Application mode,0.0112,0.0027
+Admission grade,0.01,0.0012
+Unemployment rate,0.0095,0.0021
+Debtor,0.0088,0.0014
+Previous qualification (grade),0.0087,0.0029
+Curricular units 1st sem (credited),0.0069,0.0014
+Father's occupation,0.0052,0.0015
+Father's qualification,0.0043,0.0017
+Previous qualification,0.0034,0.0016
+Application order,0.0029,0.0018
+Gender,0.0025,0.0012
+Mother's qualification,0.0014,0.0016
+Inflation rate,0.0013,0.0008
+Curricular units 1st sem (without evaluations),0.0008,0.0005
+Displaced,0.0006,0.0007
+Marital status,0.0003,0.0001
+Nationality,0.0,0.0
+Daytime/evening attendance,0.0,0.0
+International,0.0,0.0
+Educational special needs,0.0,0.0
