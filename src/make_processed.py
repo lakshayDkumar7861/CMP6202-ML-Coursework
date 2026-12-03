@@ -1,10 +1,6 @@
-"""Create a cleaned, easy-to-open copy of the dataset in data/processed/.
-
-The raw UCI file is kept untouched in data/raw/. It uses semicolons (;) as separators, so Excel shows every
-value squashed into column A. This script writes a comma-separated copy with tidy column names, which opens
-correctly in Excel. No rows or values are changed.
-
-Run from the project root:   python src/make_processed.py
+"""Make a clean copy of the dataset that opens properly in Excel.
+The raw file uses ; instead of commas, so this saves a comma version in data/processed/.
+Run:  python src/make_processed.py
 """
 
 import sys
